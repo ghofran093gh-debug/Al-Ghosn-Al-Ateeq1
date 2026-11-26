@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-en-lang="en" data-en-dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1D291E">
+
+  <title data-en="Favorites | Al Ghosn Alateeq">المفضلة | الغصن العتيق</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500&family=IBM+Plex+Sans+Arabic:wght@300;400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./favorites.css">
+</head>
+
+<body>
+  <main class="furniture favorites-page">
+
+    <header class="furniture__bar">
+      <a href="./index.html" class="furniture__logo">
+        <img src="../public/logo.png" alt="الغصن العتيق" data-en-alt="Al Ghosn Alateeq">
+      </a>
+
+      <a href="./FurniturePage/Fu.html" class="furniture__back" data-en="Back to Furniture">العودة إلى المفروشات</a>
+    </header>
+
+    <section class="furniture__main">
+
+      <div class="furniture__title-row">
+        <h1 class="furniture__title" data-en="Favorites">المفضلة</h1>
+        <img
+          src="../public/logo.png"
+          alt="الغصن العتيق" data-en-alt="Al Ghosn Alateeq"
+          class="furniture__intro-logo"
+        >
+      </div>
+
+      <p class="furniture__lead" data-en="All the pieces you carefully selected, gathered in one place.">
+        كل القطع التي اخترتموها بعناية في مكان واحد
+      </p>
+
+      <section class="favorites-content">
+
+        <div class="favorites-toolbar">
+          <h2 class="furniture__cat-title" data-en="Saved Items">القطع المحفوظة</h2>
+          <span id="favorites-count"
+            data-piece="قطعة" data-pieces="قطع"
+            data-piece-en="item" data-pieces-en="items">0 قطع</span>
+        </div>
+
+        <div class="furniture__grid favorites-grid" id="favorites-grid"></div>
+
+        <div class="favorites-empty" id="favorites-empty" hidden>
+          <span class="empty-heart">♡</span>
+          <h2 data-en="Your favorites list is currently empty">قائمتكم فارغة حالياً</h2>
+          <p data-en="You can add the pieces you love to your favorites.">يمكنكم إضافة القطع التي أعجبتكم إلى المفضلة.</p>
+
+          <a href="./FurniturePage/Fu.html" class="browse-button" data-en="Explore Furniture">اكتشفوا المفروشات</a>
+        </div>
+
+      </section>
+    </section>
+
+<a
+  class="favorites-whatsapp"
+  href="https://wa.me/966559914470"
+  target="_blank"
+  rel="noopener noreferrer"
+  aria-label="تواصل معنا عبر واتساب"
+  title="تواصل معنا عبر واتساب"
+  data-en-aria-label="Contact us on WhatsApp"
+  data-en-title="Contact us on WhatsApp"
+>
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.5 0 .1 5.4.1 12c0 2.1.6 4.1 1.6 5.9L0 24l6.3-1.7a12 12 0 0 0 5.8 1.5h.1c6.6 0 12-5.4 12-12 0-3.2-1.3-6.1-3.7-8.3ZM12.1 21.7a9.7 9.7 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4a9.7 9.7 0 1 1 8.3 4.6Zm5.3-7.3c-.3-.2-1.7-.9-2-.9-.3-.1-.5-.2-.7.2-.2.3-.8.9-.9 1.1-.2.2-.4.2-.7.1-.3-.2-1.2-.4-2.3-1.4-.8-.7-1.4-1.6-1.5-1.9-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6l-.9-2.1c-.2-.5-.5-.4-.7-.4h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.6s1.1 3 1.2 3.2c.2.2 2.2 3.4 5.3 4.7.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.1-1.4-.1-.1-.3-.2-.6-.4Z"/>
+  </svg>
+ 
+</a>
+
+  </main>
+
+  <!-- قالب بطاقة المفضلة: يستنسخه favorites.js لكل قطعة محفوظة -->
+  <template id="favorite-card-template"
+    data-remove="حذف من المفضلة" data-remove-en="Remove from Favorites"
+    data-default-name="قطعة من الغصن العتيق" data-default-name-en="A piece from Al Ghosn Alateeq"
+    data-image-error="تعذر تحميل صورة المنتج" data-image-error-en="Unable to load product image">
+    <article class="favorite-card"><figure class="favorite-card__image-wrap"><img loading="lazy" alt=""></figure><button class="favorite-remove" type="button">♥</button><div class="favorite-card__info"><h3></h3><p></p></div></article>
+  </template>
+
+  <script src="./i18n.js"></script>
+  <script src="./favorites.js"></script>
+</body>
+</html>

@@ -1,0 +1,650 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-en-lang="en" data-en-dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#2a2420" />
+
+  <title data-en="Al Ghosn Al Ateeq">الغصن العتيق</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="./index.css" />
+  <link rel="stylesheet" href="./section1.css" />
+  <link rel="stylesheet" href="./section2.css" />
+  <link rel="stylesheet" href="./footer.css" />
+  <link rel="stylesheet" href="./WhatsAppButton.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header id="home" class="hero hero--ar" dir="rtl" lang="ar"
+    data-lang-class="hero" data-en-dir="ltr" data-en-lang="en">
+
+    <!-- Slideshow -->
+    <div class="hero__slideshow" aria-hidden="true">
+      <div class="hero__slide" data-state="active"></div>
+      <div class="hero__slide"></div>
+      <div class="hero__slide"></div>
+      <div class="hero__slide"></div>
+      <div class="hero__overlay"></div>
+    </div>
+
+    <!-- Top bar -->
+    <div class="hero__bar">
+
+      <a class="hero__mark" href="#home" aria-label="الغصن العتيق">
+        <img src="../public/logo.png" alt="شعار الغصن العتيق">
+      </a>
+
+      <div class="hero__actions">
+
+        <nav class="hero__nav" dir="rtl" data-en-dir="ltr"
+          aria-label="التنقل الرئيسي" data-en-aria-label="Main navigation">
+          <ul>
+
+            <li>
+              <a class="hero__navlink" href="#home"
+                data-nav="home" aria-label="الرئيسية" data-en-aria-label="Home">
+
+                <svg viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round"
+                  aria-hidden="true">
+                  <path d="M3 10.5 12 3l9 7.5" />
+                  <path d="M5 9v10.5a1 1 0 0 0 1 1h3.5v-6h5v6H18a1 1 0 0 0 1-1V9" />
+                </svg>
+
+                <span class="hero__tip" aria-hidden="true" data-en="Home">الرئيسية</span>
+              </a>
+            </li>
+
+            <li>
+              <a class="hero__navlink"
+                href="./FurniturePage/Fu.html"
+                data-nav="collections"
+                aria-label="الأثاث والمجموعات" data-en-aria-label="Furniture &amp; Collections">
+
+                <svg viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round"
+                  aria-hidden="true">
+                  <path d="M20 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v3" />
+                  <path d="M2 11v5a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v2H6v-2a2 2 0 0 0-4 0Z" />
+                  <path d="M4 18v2" />
+                  <path d="M20 18v2" />
+                </svg>
+
+                <span class="hero__tip" aria-hidden="true" data-en="Furniture &amp; Collections">الأثاث والمجموعات</span>
+              </a>
+            </li>
+
+            <li>
+             <a class="hero__navlink" href="./favorites.html"
+  data-nav="favorites" aria-label="المفضلة" data-en-aria-label="Favorites">
+
+                <svg viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="1.5"
+                  stroke-linecap="round" stroke-linejoin="round"
+                  aria-hidden="true">
+                  <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                </svg>
+
+                <span class="hero__tip" aria-hidden="true" data-en="Favorites">المفضلة</span>
+              </a>
+            </li>
+
+          </ul>
+        </nav>
+
+        <!-- Language switch -->
+        <button type="button" class="hero__lang"
+          id="languageToggle" data-lang-toggle
+          aria-label="التبديل إلى اللغة الإنجليزية"
+          data-en-aria-label="Switch to Arabic">
+
+          <svg viewBox="0 0 24 24" width="18" height="18"
+            fill="none" stroke="currentColor"
+            stroke-width="1.5" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+
+            <circle cx="12" cy="12" r="10" />
+            <path d="M2 12h20" />
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+          </svg>
+
+          <span id="languageLabel" lang="en" data-en="العربية" data-en-lang="ar">English</span>
+        </button>
+
+      </div>
+    </div>
+
+    <!-- Centered branding -->
+    <div class="hero__brand">
+
+      <img class="hero__logo" src="../public/logo.png"
+        id="brandLogo" alt="شعار الغصن العتيق"
+        data-en-alt="Al Ghosn Al Ateeq logo" />
+
+      <h1 class="hero__name" id="brandName" data-en="Al Ghosn Al Ateeq">الغصن العتيق</h1>
+
+      <p class="hero__subtitle" id="brandSubtitle" data-en="Tailored to Order">
+        تفصيل حسب الطلب
+      </p>
+
+      <p class="hero__tagline" id="brandTagline"
+        data-en="Where furniture elegance meets the art of detail.">
+        حيث تلتقي أناقة الأثاث بفنّ التفاصيل
+      </p>
+
+    </div>
+
+    <!-- Slide indicators -->
+    <div class="hero__controls" id="slideControls"
+      role="group" aria-label="عناصر التحكم في العرض"
+      data-en-aria-label="Slideshow controls">
+
+      <button class="hero__dot hero__dot--active"
+        type="button" data-slide="0"
+        aria-label="الانتقال إلى الشريحة 1" data-en-aria-label="Go to slide 1"
+        aria-current="true">
+
+        <span class="hero__dot-fill" style="width:0%"></span>
+      </button>
+
+      <button class="hero__dot" type="button"
+        data-slide="1" aria-label="الانتقال إلى الشريحة 2" data-en-aria-label="Go to slide 2">
+      </button>
+
+      <button class="hero__dot" type="button"
+        data-slide="2" aria-label="الانتقال إلى الشريحة 3" data-en-aria-label="Go to slide 3">
+      </button>
+
+      <button class="hero__dot" type="button"
+        data-slide="3" aria-label="الانتقال إلى الشريحة 4" data-en-aria-label="Go to slide 4">
+      </button>
+
+    </div>
+
+  </header>
+
+
+  <!-- SECTION 2: Collections -->
+  <section class="s2-section" id="categories">
+
+    <div class="s2-line-layer" aria-hidden="true">
+      <svg class="s2-motion-line"
+        viewBox="0 0 1000 2200"
+        preserveAspectRatio="none">
+
+        <path class="s2-line-base s2-line-base--first"></path>
+        <path class="s2-line-base s2-line-base--second"></path>
+        <path class="s2-line-progress s2-line-progress--first"></path>
+        <path class="s2-line-progress s2-line-progress--second"></path>
+
+      </svg>
+    </div>
+
+    <div class="s2-loop-image" aria-hidden="true">
+      <img
+        src="../public/Curtain/543121e0-e387-4e5f-a596-9a3704e91494.webp"
+        alt=""
+      />
+    </div>
+
+    <div class="s2-intro">
+
+      <span class="s2-intro__eyebrow" data-en="The Art of Detail">فن التفاصيل</span>
+
+      <h2 class="s2-intro__title">
+        <span class="s2-intro__title-line1" data-en="We create beauty">نصنع الجمال</span>
+        <br />
+        <span class="s2-intro__title-line2" data-en="to your taste">على ذوقك</span>
+      </h2>
+
+      <p class="s2-intro__description"
+        data-en="Because every space has a story, we design the details with care to express your taste and give your home a character like no other.">لأن لكل مساحة حكاية، نصمم التفاصيل بعناية لتعبّر عن ذوقك وتمنح منزلك شخصية لا تشبه سواه.</p>
+
+      <span class="s2-intro__line"></span>
+
+    </div>
+
+    <div class="s2-gallery"
+      data-add="إضافة إلى المفضلة" data-add-en="Add to favorites"
+      data-remove="إزالة من المفضلة" data-remove-en="Remove from favorites">
+      <div class="s2-gallery__item s2-gallery__item--1">
+        <article class="s2-card">
+          <div class="s2-card__visual"><button type="button" class="s2-card__main-image" aria-label="الستائر" data-en-aria-label="Curtains"><img src="../public/Curtain/1d37ed1b-80f8-4e9a-9466-b3170ae056f0.webp" alt="الستائر" data-en-alt="Curtains" loading="lazy"></button><button type="button" class="s2-card__second-image" aria-label="الستائر" data-en-aria-label="Curtains"><img src="../public/Curtain/4651f641-a851-4a09-bda4-7fb39ccbf850.webp" alt="الستائر" data-en-alt="Curtains" loading="lazy"></button><button type="button" class="s2-card__heart" aria-pressed="false" aria-label="إضافة إلى المفضلة"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.8a5.5 5.5 0 0 0-7.8 0L12 5.9l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.3 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/></svg></button></div>
+          <a class="s2-card__label" href="./FurniturePage/Fu.html#curtains"><span data-en="Curtains">الستائر</span><span class="s2-card__arrow" aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+      <div class="s2-gallery__item s2-gallery__item--2">
+        <article class="s2-card">
+          <div class="s2-card__visual"><button type="button" class="s2-card__main-image" aria-label="الكنب" data-en-aria-label="Sofas"><img src="../public/sofas/030b281a-bc01-495b-934f-d8c0a02dc490.webp" alt="الكنب" data-en-alt="Sofas" loading="lazy"></button><button type="button" class="s2-card__second-image" aria-label="الكنب" data-en-aria-label="Sofas"><img src="../public/sofas/37e1fc89-5ae5-4008-9747-6a7a585e4e7e.webp" alt="الكنب" data-en-alt="Sofas" loading="lazy"></button><button type="button" class="s2-card__heart" aria-pressed="false" aria-label="إضافة إلى المفضلة"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.8a5.5 5.5 0 0 0-7.8 0L12 5.9l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.3 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/></svg></button></div>
+          <a class="s2-card__label" href="./FurniturePage/Fu.html#sofas"><span data-en="Sofas">الكنب</span><span class="s2-card__arrow" aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+      <div class="s2-gallery__item s2-gallery__item--3">
+        <article class="s2-card">
+          <div class="s2-card__visual"><button type="button" class="s2-card__main-image" aria-label="الطاولات" data-en-aria-label="Tables"><img src="../public/Tables/bi.jpeg" alt="الطاولات" data-en-alt="Tables" loading="lazy"></button><button type="button" class="s2-card__second-image" aria-label="الطاولات" data-en-aria-label="Tables"><img src="../public/Tables/icir.jpeg" alt="الطاولات" data-en-alt="Tables" loading="lazy"></button><button type="button" class="s2-card__heart" aria-pressed="false" aria-label="إضافة إلى المفضلة"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.8a5.5 5.5 0 0 0-7.8 0L12 5.9l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.3 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/></svg></button></div>
+          <a class="s2-card__label" href="./FurniturePage/Fu.html#dining"><span data-en="Tables">الطاولات</span><span class="s2-card__arrow" aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+      <div class="s2-gallery__item s2-gallery__item--4">
+        <article class="s2-card">
+          <div class="s2-card__visual"><button type="button" class="s2-card__main-image" aria-label="اللوحات" data-en-aria-label="Paintings"><img src="../public/Painting/dhgf.webp" alt="اللوحات" data-en-alt="Paintings" loading="lazy"></button><button type="button" class="s2-card__second-image" aria-label="اللوحات" data-en-aria-label="Paintings"><img src="../public/Painting/fghj.webp" alt="اللوحات" data-en-alt="Paintings" loading="lazy"></button><button type="button" class="s2-card__heart" aria-pressed="false" aria-label="إضافة إلى المفضلة"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.8a5.5 5.5 0 0 0-7.8 0L12 5.9l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.3 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/></svg></button></div>
+          <a class="s2-card__label" href="./FurniturePage/Fu.html#paintings"><span data-en="Paintings">اللوحات</span><span class="s2-card__arrow" aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+      <div class="s2-gallery__item s2-gallery__item--5">
+        <article class="s2-card">
+          <div class="s2-card__visual"><button type="button" class="s2-card__main-image" aria-label="تشكيلة مختارة" data-en-aria-label="Selected Collection"><img src="../public/min/gh.jpeg" alt="تشكيلة مختارة" data-en-alt="Selected Collection" loading="lazy"></button><button type="button" class="s2-card__second-image" aria-label="تشكيلة مختارة" data-en-aria-label="Selected Collection"><img src="../public/min/images (1).jpg" alt="تشكيلة مختارة" data-en-alt="Selected Collection" loading="lazy"></button><button type="button" class="s2-card__heart" aria-pressed="false" aria-label="إضافة إلى المفضلة"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.8a5.5 5.5 0 0 0-7.8 0L12 5.9l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.3 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/></svg></button></div>
+          <a class="s2-card__label" href="./FurniturePage/Fu.html"><span data-en="Selected Collection">تشكيلة مختارة</span><span class="s2-card__arrow" aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </div>
+
+    <div class="s2-gallery-heading">
+      <span class="s2-gallery-heading__title" data-en="Discover Our Collections">اكتشف مجموعاتنا</span>
+      <span class="s2-gallery-heading__line"></span>
+      <span>01 — 05</span>
+    </div>
+
+    <div class="s2-lightbox" hidden
+      role="dialog" aria-modal="true">
+
+      <button class="s2-lightbox__close"
+        type="button" aria-label="إغلاق الصورة"
+        data-en-aria-label="Close image">×</button>
+
+      <img class="s2-lightbox__image" src="" alt="" />
+
+    </div>
+
+  </section>
+
+
+  <!-- SECTION 2: Design Your Sofa -->
+  <section class="section2" dir="rtl" data-en-dir="ltr">
+
+    <div class="section2__visual">
+      <div class="section2__background is-active"></div>
+      <div class="section2__background"></div>
+      <div class="section2__background"></div>
+      <div class="section2__overlay"></div>
+    </div>
+
+    <div class="section2__left"></div>
+
+    <div class="section2__right">
+
+      <div class="section2__intro">
+        <span class="section2__eyebrow" data-en="From Your Choice to Completion">من اختيارك إلى التنفيذ</span>
+        <h2 data-en="Your Sofa Set... Your Own Taste">صالونك... بذوقك الخاص</h2>
+        <p data-en="Give your furniture a new life and choose the details that reflect you. We accompany you at every step, from choosing the fabric and color to the finest stages of execution.">امنح أثاثك حياة متجددة، واختر التفاصيل التي تشبهك. نحن نرافقك في كل خطوة من اختيار القماش واللون إلى أدق مراحل التنفيذ.</p>
+      </div>
+
+      <article class="section2__item">
+
+        <div class="section2__item-heading">
+          <span class="section2__number">01</span>
+          <h3 data-en="How Do We Choose the Colors?">كيف نختار الألوان؟</h3>
+        </div>
+
+        <p class="section2__description" data-en="Every home has its own colors and spirit. We help you choose fabrics and colors that harmonize with your furniture and complement the walls, lighting, and surrounding details, so that together we arrive at an elegant look that reflects your taste and gives your space a sense of harmony.">لكل منزل ألوانه وروحه الخاصة. نساعدك على اختيار الأقمشة والألوان التي تنسجم مع أثاث منزلك، وتتكامل مع الجدران والإضاءة والتفاصيل المحيطة، لنصل معاً إلى مظهر أنيق يعكس ذوقك ويمنح مساحتك إحساساً بالانسجام.</p>
+
+        <div class="section2__detail-image">
+          <img src="../public/immg10.jpg" alt="عينات الأقمشة والألوان المستخدمة في التنجيد" data-en-alt="Fabric and color samples used in upholstery" loading="lazy" />
+          <span data-en="Colors that suit your taste">ألوان تنسجم مع ذوقك</span>
+        </div>
+
+      </article>
+
+      <article class="section2__item">
+
+        <div class="section2__item-heading">
+          <span class="section2__number">02</span>
+          <h3 data-en="Choose Your Design">اختر تصميمك</h3>
+        </div>
+
+        <p class="section2__description" data-en="Start by choosing the shape you love, then select the type, texture, and color of the fabric, and pick the details that give your sofa set its own character. Whether you lean toward the timeless classic style or a calm contemporary design, we help you coordinate your choices to suit your home and express your personality.">ابدأ باختيار الشكل الذي تحبه، ثم حدّد نوع القماش وملمسه ولونه، واختر التفاصيل التي تمنح الصالون طابعه الخاص. سواء كنت تميل إلى الأسلوب الكلاسيكي العريق أو التصميم العصري الهادئ، نساعدك على تنسيق اختياراتك لتناسب منزلك وتعبر عن شخصيتك.</p>
+
+        <div class="section2__detail-image">
+          <img src="../public/immg12.jpg" alt="تصاميم وأشكال الأثاث والصالونات" data-en-alt="Furniture and sofa set designs and shapes" loading="lazy" />
+          <span data-en="Details that make the difference">تفاصيل تصنع الفرق</span>
+        </div>
+
+      </article>
+
+      <article class="section2__item">
+
+        <div class="section2__item-heading">
+          <span class="section2__number">03</span>
+          <h3 data-en="How Do We Carry Out Our Work?">كيف ننفّذ عملنا؟</h3>
+        </div>
+
+        <p class="section2__description" data-en="Once your choices are approved, work begins in our workshop to renovate your sofa set and replace its fabric according to the agreed design. We care about the upholstery details, precision of execution, and quality of finish, so your furniture regains its beauty with a renewed look that combines comfort and elegance.">بعد اعتماد اختياراتك، يبدأ العمل في مشغلنا على تجديد صالونك وتغيير قماشه وفق التصميم المتفق عليه. نهتم بتفاصيل التنجيد ودقة التنفيذ وجودة التشطيب، حتى يستعيد أثاثك جماله بإطلالة متجددة تجمع بين الراحة والأناقة.</p>
+
+        <div class="section2__detail-image">
+          <img src="../public/immg11.jpg" alt="تنفيذ أعمال تجديد وتنجيد الأثاث" data-en-alt="Furniture renovation and upholstery work" loading="lazy" />
+          <span data-en="Care in every detail">عناية في كل تفصيل</span>
+        </div>
+
+      </article>
+
+      <!-- بطاقة اختر تصميمك -->
+      <div class="design-cta">
+        <span class="design-cta__eyebrow" data-en="A Design That Reflects You">تصميم يعبّر عنك</span>
+        <h3 data-en="Choose Your Design">اختر تصميمك</h3>
+        <h4 data-en="Let us create something that feels like you">ودعنا نصنع لك ما يشبه ذوقك</h4>
+        <p data-en="From the first idea to the finest details, we design furniture that reflects your personality and complements your home.">من الفكرة الأولى إلى أدق التفاصيل، نصمم أثاثك ليعكس شخصيتك وينسجم مع منزلك.</p>
+        <a class="design-cta__button"
+          href="https://wa.me/966559914470?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D9%85%D8%B9%D8%B1%D9%81%D8%A9%20%D8%A7%D9%84%D9%85%D8%B2%D9%8A%D8%AF%20%D8%B9%D9%86%20%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D8%A3%D8%AB%D8%A7%D8%AB%20%D8%AE%D8%A7%D8%B5%20%D8%A8%D9%8A%20%D9%84%D8%AF%D9%89%20%D8%A7%D9%84%D8%BA%D8%B5%D9%86%20%D8%A7%D9%84%D8%B9%D8%AA%D9%8A%D9%82."
+          target="_blank" rel="noopener noreferrer"><span data-en="Contact Us">تواصل معنا</span> <span aria-hidden="true">←</span></a>
+        <span class="design-cta__note" data-en="Let's talk about your design">لنتحدث عن تصميمك وتفاصيله</span>
+      </div>
+
+      <!-- خاتمة القسم -->
+      <div class="section2__closing">
+        <span data-en="Al Ghosn Al Ateeq">الغصن العتيق</span>
+        <p data-en="Beauty begins with the details.">الجمال يبدأ من التفاصيل.</p>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- SECTION 6 + FOOTER -->
+ <div class="footer-experience" id="footerExperience" dir="rtl" data-en-dir="ltr">
+
+    <!-- SHOWCASE SECTION -->
+    <section class="section6 footer-showcase" dir="rtl" data-en-dir="ltr">
+
+      <div class="section6__content">
+
+        <div class="section6__heading">
+          <span data-en="AL GHOSN ALATEEQ">الغصن العتيق</span>
+          <h2 data-en="Discover Our World">اكتشفوا عالمنا</h2>
+          <p data-en="Carefully selected details to bring elegance and beauty into your home.">
+            تفاصيل مختارة بعناية لتضيف لمنازلكم لمسة من الأناقة والجمال.
+          </p>
+        </div>
+
+        <div class="section6__cards">
+
+          <!-- DINING TABLES -->
+          <a href="./FurniturePage/Fu.html#dining"
+            class="section6__card">
+
+            <div class="section6__card-inner">
+
+              <div class="section6__image-wrapper">
+                <img
+                  src="../public/Tables/vyu.jpeg"
+                  alt="طاولات الطعام" data-en-alt="Dining Tables"
+                  class="section6__image"
+                  loading="lazy"
+                />
+                <div class="section6__image-overlay"></div>
+              </div>
+
+              <div class="section6__card-content">
+                <h3 data-en="Dining Tables">طاولات الطعام</h3>
+                <span class="section6__underline"></span>
+                <p data-en="Designs that combine elegance and functionality.">تصاميم تجمع بين الفخامة والعملية.</p>
+
+                <span class="section6__link">
+                  <span data-en="Discover More">اكتشف المزيد</span>
+                  <span data-en="→">←</span>
+                </span>
+              </div>
+
+            </div>
+          </a>
+
+          <!-- PAINTINGS -->
+          <a href="./FurniturePage/Fu.html#paintings"
+            class="section6__card">
+
+            <div class="section6__card-inner">
+
+              <div class="section6__image-wrapper">
+                <img
+                  src="../public/Painting/Golden Blaze Horse Portrait.png"
+                  alt="اللوحات الفنية" data-en-alt="Artworks"
+                  class="section6__image"
+                  loading="lazy"
+                />
+                <div class="section6__image-overlay"></div>
+              </div>
+
+              <div class="section6__card-content">
+                <h3 data-en="Artworks">اللوحات الفنية</h3>
+                <span class="section6__underline"></span>
+                <p data-en="Artistic touches that give every space a unique character.">لمسات فنية تمنح المكان شخصية مميزة.</p>
+
+                <span class="section6__link">
+                  <span data-en="Discover More">اكتشف المزيد</span>
+                  <span data-en="→">←</span>
+                </span>
+              </div>
+
+            </div>
+          </a>
+
+          <!-- CURTAINS -->
+          <a href="./FurniturePage/Fu.html#curtains"
+            class="section6__card">
+
+            <div class="section6__card-inner">
+
+              <div class="section6__image-wrapper">
+                <img
+                  src="../public/Curtain/4651f641-a851-4a09-bda4-7fb39ccbf850.webp"
+                  alt="الستائر" data-en-alt="Curtains"
+                  class="section6__image"
+                  loading="lazy"
+                />
+                <div class="section6__image-overlay"></div>
+              </div>
+
+              <div class="section6__card-content">
+                <h3 data-en="Curtains">الستائر</h3>
+                <span class="section6__underline"></span>
+                <p data-en="Elegant details that complete the beauty of your space.">تفاصيل أنيقة تكمل جمال المساحات.</p>
+
+                <span class="section6__link">
+                  <span data-en="Discover More">اكتشف المزيد</span>
+                  <span data-en="→">←</span>
+                </span>
+              </div>
+
+            </div>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer" id="contact" dir="rtl" data-en-dir="ltr">
+
+      <div class="site-footer__inner">
+
+        <div class="site-footer__columns">
+
+          <!-- QUICK LINKS -->
+          <nav class="site-footer__nav" aria-label="روابط الموقع" data-en-aria-label="Website navigation">
+
+            <h3 class="site-footer__heading" data-en="Quick Links">روابط سريعة</h3>
+
+            <a href="./index.html#home" data-en="Home">الرئيسية</a>
+            <a href="./FurniturePage/Fu.html#sofas" data-en="Furniture">المفروشات</a>
+            <a href="./FurniturePage/Fu.html#dining" data-en="Dining Tables">طاولات الطعام</a>
+            <a href="./FurniturePage/Fu.html#curtains" data-en="Curtains">الستائر</a>
+          <a href="./favorites.html" data-en="Favorites">المفضلة</a>
+
+          </nav>
+
+          <!-- CONTACT -->
+          <section class="site-footer__contact">
+
+            <h3 class="site-footer__heading" data-en="Contact Us">تواصل معنا</h3>
+
+            <p class="site-footer__contact-intro" data-en="We would be delighted to answer your questions.">
+              يسعدنا تواصلكم معنا للإجابة عن استفساراتكم.
+            </p>
+
+            <a
+              class="site-footer__phone"
+              href="https://wa.me/966559914470"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span class="site-footer__contact-icon">☎</span>
+              <span dir="ltr">+966 55 991 4470</span>
+            </a>
+
+            <a
+              class="site-footer__whatsapp"
+              href="https://wa.me/966559914470"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span aria-hidden="true">◉</span>
+              <span data-en="Contact us on WhatsApp">تواصل عبر واتساب</span>
+              <span class="site-footer__arrow">↗</span>
+            </a>
+
+            <div class="site-footer__socials">
+
+              <a
+                href="https://www.snapchat.com/add/lgsnltyq"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="سناب شات"
+                title="سناب شات"
+                data-en-aria-label="Snapchat"
+                data-en-title="Snapchat"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 2.2c-3.1 0-5 2.2-5 5.4 0 1.1.2 2.1.1 2.8-.1.7-.7 1.2-1.7 1.6-.6.2-.9.6-.7 1 .2.5 1.1.7 1.8.9.6.2.8.6.7 1.1-.2.7-1.1 1.1-2.1 1.3-.7.2-.9.6-.5 1 .5.5 1.7.4 2.5.8.7.3.8 1 1.7 1.4.8.4 1.8.2 3.2.2s2.4.2 3.2-.2c.9-.4 1-1.1 1.7-1.4.8-.4 2-.3 2.5-.8.4-.4.2-.8-.5-1-1-.2-1.9-.6-2.1-1.3-.1-.5.1-.9.7-1.1.7-.2 1.6-.4 1.8-.9.2-.4-.1-.8-.7-1-1-.4-1.6-.9-1.7-1.6-.1-.7.1-1.7.1-2.8 0-3.2-1.9-5.4-5-5.4Z"/>
+                </svg>
+              </a>
+
+            </div>
+
+            <!-- OPENING HOURS -->
+            <div class="site-footer__hours">
+
+              <div class="site-footer__hours-title">
+
+                <span class="site-footer__hours-dot"></span>
+
+                <h3 data-en="Opening Hours">ساعات العمل</h3>
+
+                <span
+                  class="site-footer__status is-closed"
+                  id="footerOpeningStatus"
+                  data-open="مفتوح الآن" data-open-en="Open Now"
+                  data-closed="مغلق الآن" data-closed-en="Closed Now"
+                >
+                  مغلق الآن
+                </span>
+
+              </div>
+
+              <p data-en="Morning: 9:00 AM – 12:00 PM">الفترة الصباحية: 9:00 صباحاً – 12:00 ظهراً</p>
+              <p data-en="Evening: 4:00 PM – 11:00 PM">الفترة المسائية: 4:00 مساءً – 11:00 مساءً</p>
+
+            </div>
+
+          </section>
+
+      
+<!-- MAP -->
+<section class="site-footer__map-section">
+
+  <h3 class="site-footer__heading" data-en="Our Location">
+    موقعنا
+  </h3>
+
+  <p
+    class="site-footer__map-description"
+    data-en="We look forward to welcoming you and showing you our collection."
+  >
+    يسعدنا زيارتكم والتعرف على مجموعتنا في المملكة العربية السعودية، الباحة.
+  </p>
+
+  <div class="site-footer__map">
+
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3748.7903784870837!2d41.4547009!3d20.0173107!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x15ef453aac985697%3A0xea0136c2fd9a1d73!2z2KfZhNi62LXZhiDYp9mE2LnYqtmK2YIg2YTZhNin2KvYp9ir!5e0!3m2!1sen!2snl!4v1795688525388!5m2!1sen!2snl"
+      title="موقع الغصن العتيق على الخريطة"
+      data-en-title="Al Ghosn Alateeq location on Google Maps"
+      loading="lazy"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen
+    ></iframe>
+
+  </div>
+
+  <a
+    class="site-footer__map-link"
+    href="https://maps.app.goo.gl/Kgw62cLai7jdKpiS8?g_st=aw"
+    data-en="View on Google Maps"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    عرض الموقع على خرائط Google
+  </a>
+
+</section>
+
+
+        <!-- COPYRIGHT -->
+        <div class="site-footer__bottom">
+
+          <p id="footerCopyright">© <span id="footerYear">2026</span> <span data-en="Al Ghosn Alateeq. All rights reserved.">الغصن العتيق. جميع الحقوق محفوظة.</span></p>
+
+          <p class="site-footer__bottom-note" data-en="Designed with care and attention to detail.">
+            صُمم بعناية واهتمام بالتفاصيل.
+          </p>
+
+        </div>
+
+      </div>
+
+    </footer>
+
+  </div>
+
+
+  <!-- WHATSAPP BUTTON -->
+  <button
+    class="whatsapp-button"
+    aria-label="إرسال المفضلة عبر واتساب"
+    title="تواصل عبر واتساب"
+  >
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+      <path
+        fill="currentColor"
+        d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 6.9L3.5 29l6.5-1.7a13 13 0 0 0 6 1.5h.1c7.2 0 13-5.8 13-13S23.2 3 16 3Zm0 23.5c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-3.9 1 1-3.8-.3-.4a10.5 10.5 0 1 1 9 4.9Zm5.8-7.8c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6-.1-.2-.7-1.7-1-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.1 1.4 3.3c.2.2 2.3 3.5 5.5 4.9 3.2 1.4 3.2.9 3.8.9.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.3-.6-.4Z"
+      />
+    </svg>
+  </button>
+
+
+  <!-- JavaScript: للتفاعلات فقط (النصوص كلها في الـ HTML) -->
+  <script src="./i18n.js" defer></script>
+  <script src="./index.js" defer></script>
+  <script src="./section1.js" defer></script>
+  <script src="./section2.js" defer></script>
+  <script src="./footer.js" defer></script>
+  <script src="./WhatsAppButton.js" defer></script>
+
+</body>
+</html>
