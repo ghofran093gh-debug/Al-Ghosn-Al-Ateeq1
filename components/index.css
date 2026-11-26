@@ -58,10 +58,10 @@ body {
 }
 
 /* صور الشرائح (كانت تُضبط من الجافا) */
-.hero__slide:nth-child(1) { background-image: url("../public/img1.jpeg"); background-position: 50% 55%; }
-.hero__slide:nth-child(2) { background-image: url("../public/img2.jpg");  background-position: 50% 50%; }
-.hero__slide:nth-child(3) { background-image: url("../public/img3.jpg");  background-position: 50% 48%; }
-.hero__slide:nth-child(4) { background-image: url("../public/img4.jpg");  background-position: 50% 52%; }
+.hero__slide:nth-child(1) { background-image: url("./public/img1.jpeg"); background-position: 50% 55%; }
+.hero__slide:nth-child(2) { background-image: url("./public/img2.jpg");  background-position: 50% 50%; }
+.hero__slide:nth-child(3) { background-image: url("./public/img3.jpg");  background-position: 50% 48%; }
+.hero__slide:nth-child(4) { background-image: url("./public/img4.jpg");  background-position: 50% 52%; }
 
 .hero__slide[data-state="active"] {
   z-index: 2;

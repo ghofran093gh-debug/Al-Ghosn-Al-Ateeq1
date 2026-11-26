@@ -57,9 +57,9 @@
 }
 
 /* صور الصالون المتبدلة */
-.section2__background:nth-child(1) { background-image: url("../public/immg3.jpg"); }
-.section2__background:nth-child(2) { background-image: url("../public/immg4.jpg"); }
-.section2__background:nth-child(3) { background-image: url("../public/immg5.jpg"); }
+.section2__background:nth-child(1) { background-image: url("./public/immg3.jpg"); }
+.section2__background:nth-child(2) { background-image: url("./public/immg4.jpg"); }
+.section2__background:nth-child(3) { background-image: url("./public/immg5.jpg"); }
 
 .section2__overlay {
   position: absolute;
